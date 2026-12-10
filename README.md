@@ -19,27 +19,3 @@ Battery-Management-System/
 * **Data Processing:** NumPy, Pandas
 * **Modeling & Evaluation:** Scikit-learn (Linear Regression)
 * **Visualization:** Matplotlib
-
-## Getting Started
-
-### 1. Clone the Repository
-```bash
-git clone https://github.com/akshat1811-b/Battery-Management-System.git
-cd Battery-Management-System
-```
-
-### 2. Install Dependencies
-```bash
-pip install numpy pandas matplotlib scikit-learn
-```
-
-### 3. Run the Pipeline
-```bash
-python main.py
-```
-
-## Roadmap
-* [x] Baseline Linear Regression model for capacity fade and RUL estimation
-* [ ] Feature engineering on cycle-level voltage, current, and thermal curves
-* [ ] Benchmarking non-linear and ensemble models (Random Forest, XGBoost, SVR)
-* [ ] Cross-battery validation on NASA Ames Prognostics battery datasets
